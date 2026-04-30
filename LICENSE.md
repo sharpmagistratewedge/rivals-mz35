@@ -1,4 +1,4 @@
-
+smart Script for rivals is the best rivals Script, featuring silent aim and custom skins. Safe and powerful for all your needs.
 
 
 
